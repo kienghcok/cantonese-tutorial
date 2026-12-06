@@ -19,9 +19,9 @@ window.TEXTBOOK_DATA = {
 
       // 扉頁引句（純展示，無音頻）
       leadSentence: {
-        cantonese: "早晨！——早晨！去邊呀？",
-        pinyin: "Zou²sen⁴! — Zou²sen⁴! Hêu³ bin¹ a³?",
-        mandarin: "早上好！——早上好！上哪兒去？"
+        cantonese: "你貴姓呀？——我姓王。",
+        pinyin: "Néi⁵ guei³ xing³ a³? — Ngo⁵ xing³ Wong⁴.",
+        mandarin: "您貴姓？——我姓王。"
       },
 
       // 一、課文與普通話對譯（保留你已調校好的時間軸）
