@@ -28,7 +28,7 @@ window.TEXTBOOK_DATA = {
       dialogues: [
         {
           cantonese: "我哋初次見面，認識一下先。",
-          pinyin: "Ngo⁵dei⁶ co¹qi³ gin³min⁶, ying⁶xig¹ yed¹ha⁵ xin¹.",
+          pinyin: "Ngo⁵déi⁶ co¹qi³ gin³min⁶, ying⁶xig¹ yed¹ha⁵ xin¹.",
           mandarin: "我們初次見面，先認識一下。",
           audio: "audio/1-1.mp3|5.5|9.5"
         },
